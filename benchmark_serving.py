@@ -758,7 +758,7 @@ def main(args: argparse.Namespace):
             file_name = os.path.join(args.result_dir, file_name)
         with open(file_name, "w", encoding='utf-8') as outfile:
             json.dump(result_json, outfile)
-        save_to_pytorch_benchmark_format(args, result_json, file_name)
+        # save_to_pytorch_benchmark_format(args, result_json, file_name)
 
 
 if __name__ == "__main__":
